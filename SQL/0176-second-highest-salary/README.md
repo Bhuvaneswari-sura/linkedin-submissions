@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Language:** MySQL · **Solved:** 2026-12-12  
 **Topics:** Database  
-**Runtime:** 208 ms (beats 99.8%) · **Memory:** 0B (beats 100.0%)  
+**Runtime:** 211 ms (beats 99.6%) · **Memory:** 0B (beats 100.0%)  
 [View on LeetCode](https://leetcode.com/problems/second-highest-salary/)
 
 ## Question
@@ -65,12 +65,9 @@ Output:
 ## My Solution
 
 ```sql
-# Write your MySQL query statement below
-select MAX(salary) as SecondHighestSalary from
-(
-Select salary,dense_rank() OVER(ORDER BY salary desc) salary_rank
-from Employee
-) as t where t.salary_rank=2
+SELECT MAX(salary) as SecondHighestSalary 
+FROM Employee
+WHERE salary < (SELECT MAX(salary) FROM Employee);
 ```
 
 Code file: [`solution.sql`](./solution.sql)

@@ -9,7 +9,7 @@ SQL and coding problems I solve on LeetCode, saved automatically by my own brows
 
 | Date | Problem | Difficulty | Language | Runtime |
 |------|---------|------------|----------|---------|
-| 2026-12-12 | [176. Second Highest Salary](./SQL/0176-second-highest-salary) | Medium | MySQL | 208 ms |
+| 2026-12-12 | [176. Second Highest Salary](./SQL/0176-second-highest-salary) | Medium | MySQL | 211 ms |
 | 2026-12-11 | [197. Rising Temperature](./SQL/0197-rising-temperature) | Easy | MySQL | 364 ms |
 | 2026-12-05 | [1068. Product Sales Analysis I](./SQL/1068-product-sales-analysis-i) | Easy | MySQL | 1686 ms |
 | 2026-12-04 | [1683. Invalid Tweets](./SQL/1683-invalid-tweets) | Easy | MySQL | 545 ms |
